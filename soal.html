@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ujian PAI Kelas 8</title>
+
+<style>
+body{
+font-family:Arial,sans-serif;
+background:#f4f4f4;
+margin:0;
+padding:15px;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,.1);
+}
+
+h1{
+text-align:center;
+}
+
+input[type=text],
+textarea{
+width:100%;
+padding:10px;
+margin-top:5px;
+margin-bottom:15px;
+box-sizing:border-box;
+}
+
+.soal{
+margin-bottom:25px;
+padding:10px;
+border-bottom:1px solid #ddd;
+}
+
+button{
+width:100%;
+padding:15px;
+font-size:18px;
+background:#198754;
+color:white;
+border:none;
+border-radius:8px;
+}
+
+#hasil{
+margin-top:20px;
+padding:15px;
+background:#eef;
+border-radius:8px;
+display:none;
+}
+
+.benar{
+color:green;
+font-weight:bold;
+}
+
+.salah{
+color:red;
+font-weight:bold;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<h1>UJIAN PAI KELAS 8</h1>
+
+<label>Nama Siswa</label> <input type="text" id="nama">
+
+<label>Kelas</label> <input type="text" id="kelas">
+
+<div id="soalArea">
+
+<!-- SOAL PG NANTI MASUK DI SINI -->
+
+<div class="soal">
+  
+<div class="soal">
+<!-- SOAL 1 -->
+<div class="question">
+<p>1. I _____ football yesterday.</p>
+<label><input type="radio" name="q1" value="A"> play</label><br>
+<label><input type="radio" name="q1" value="B"> played</label><br>
+<label><input type="radio" name="q1" value="C"> playing</label><br>
+<label><input type="radio" name="q1" value="D"> plays</label>
+</div>
+
+<!-- SOAL 2 -->
+<div class="question">
+<p>2. They _____ to the zoo last Sunday.</p>
+<label><input type="radio" name="q2" value="A"> go</label><br>
+<label><input type="radio" name="q2" value="B"> gone</label><br>
+<label><input type="radio" name="q2" value="C"> went</label><br>
+<label><input type="radio" name="q2" value="D"> going</label>
+</div>
+
+<!-- SOAL 3 -->
+<div class="question">
+<p>3. She _____ TV now.</p>
+<label><input type="radio" name="q3" value="A"> watch</label><br>
+<label><input type="radio" name="q3" value="B"> watches</label><br>
+<label><input type="radio" name="q3" value="C"> watched</label><br>
+<label><input type="radio" name="q3" value="D"> is watching</label>
+</div>
+
+<!-- SOAL 4 -->
+<div class="question">
+<p>4. I was sleeping _____ my mother called me.</p>
+<label><input type="radio" name="q4" value="A"> while</label><br>
+<label><input type="radio" name="q4" value="B"> when</label><br>
+<label><input type="radio" name="q4" value="C"> because</label><br>
+<label><input type="radio" name="q4" value="D"> after</label>
+</div>
+
+<!-- SOAL 5 -->
+<div class="question">
+<p>5. Rina is _____ than Sinta.</p>
+<label><input type="radio" name="q5" value="A"> tall</label><br>
+<label><input type="radio" name="q5" value="B"> tallest</label><br>
+<label><input type="radio" name="q5" value="C"> taller</label><br>
+<label><input type="radio" name="q5" value="D"> more tall</label>
+</div>
+
+<!-- SOAL 6 -->
+<div class="question">
+<p>6. Mount Everest is the _____ mountain in the world.</p>
+<label><input type="radio" name="q6" value="A"> high</label><br>
+<label><input type="radio" name="q6" value="B"> higher</label><br>
+<label><input type="radio" name="q6" value="C"> highest</label><br>
+<label><input type="radio" name="q6" value="D"> most high</label>
+</div>
+
+<!-- SOAL 7 -->
+<div class="question">
+<p>7. English is _____ difficult than Math.</p>
+<label><input type="radio" name="q7" value="A"> most</label><br>
+<label><input type="radio" name="q7" value="B"> more</label><br>
+<label><input type="radio" name="q7" value="C"> many</label><br>
+<label><input type="radio" name="q7" value="D"> much</label>
+</div>
+
+<!-- SOAL 8 -->
+<div class="question">
+<p>8. They were playing football _____ it started to rain.</p>
+<label><input type="radio" name="q8" value="A"> while</label><br>
+<label><input type="radio" name="q8" value="B"> because</label><br>
+<label><input type="radio" name="q8" value="C"> when</label><br>
+<label><input type="radio" name="q8" value="D"> but</label>
+</div>
+
+<div class="question">
+<p><b>Announcement</b><br>
+There will be a school cleaning activity on Saturday, June 14th.
+All students must attend.
+Principal
+</p>
+</div>
+
+<div class="question">
+<p>9. What is the announcement about?</p>
+<label><input type="radio" name="q9" value="A"> Schoo
+
+
+l trip</label><br>
+<label><input type="radio" name="q9" value="B"> Cleaning activity</label><br>
+<label><input type="radio" name="q9" value="C"> Competition</label><br>
+<label><input type="radio" name="q9" value="D"> Holiday</label>
+</div>
+
+<div class="question">
+<p>10. When will the activity be held?</p>
+<label><input type="radio" name="q10" value="A"> Monday</label><br>
+<label><input type="radio" name="q10" value="B"> Tuesday</label><br>
+<label><input type="radio" name="q10" value="C"> Saturday</label><br>
+<label><input type="radio" name="q10" value="D"> Sunday</label>
+</div>
+
+<div class="question">
+<p>11. Who made the announcement?</p>
+<label><input type="radio" name="q11" value="A"> Teacher</label><br>
+<label><input type="radio" name="q11" value="B"> Student</label><br>
+<label><input type="radio" name="q11" value="C"> Principal</label><br>
+<label><input type="radio" name="q11" value="D"> Parent</label>
+</div>
+
+<div class="question">
+<p><b>Recount Text</b><br>
+Last Sunday, I went to the zoo with my family.
+We saw many animals and took pictures.
+We were very happy.
+</p>
+</div>
+
+<div class="question">
+<p>12. Where did the writer go?</p>
+<label><input type="radio" name="q12" value="A"> Market</label><br>
+<label><input type="radio" name="q12" value="B"> Beach</label><br>
+<label><input type="radio" name="q12" value="C"> Zoo</label><br>
+<label><input type="radio" name="q12" value="D"> School</label>
+</div>
+
+<div class="question">
+<p>13. Who did the writer go with?</p>
+<label><input type="radio" name="q13" value="A"> Friends</label><br>
+<label><input type="radio" name="q13" value="B"> Family</label><br>
+<label><input type="radio" name="q13" value="C"> Teacher</label><br>
+<label><input type="radio" name="q13" value="D"> Brother</label>
+</div>
+
+<div class="question">
+<p>14. How did the writer feel?</p>
+<label><input type="radio" name="q14" value="A"> Sad</label><br>
+<label><input type="radio" name="q14" value="B"> Angry</label><br>
+<label><input type="radio" name="q14" value="C"> Happy</label><br>
+<label><input type="radio" name="q14" value="D"> Tired</label>
+</div>
+
+<div class="question">
+<p>15. The text tells about ...</p>
+<label><input type="radio" name="q15" value="A"> Future plan</label><br>
+<label><input type="radio" name="q15" value="B"> Past experience</label><br>
+<label><input type="radio" name="q15" value="C"> Announcement</label><br>
+<label><input type="radio" name="q15" value="D"> Invitation</label>
+</div>
+
+<div class="question">
+<p><b>Short Message</b><br>
+To: Dina<br>
+Please water the flowers after school.<br>
+Mom
+</p>
+</div>
+
+<div class="question">
+<p>16. Who wrote the message?</p>
+<label><input type="radio" name="q16" value="A"> Dina</label><br>
+<label><input type="radio" name="q16" value="B"> Mom</label><br>
+<label><input type="radio" name="q16" value="C"> Teacher</label><br>
+<label><input type="radio" name="q16" value="D"> Friend</label>
+</div>
+
+<div class="question">
+<p>17. Who receives the message?</p>
+<label><input type="radio" name="q17" value="A"> Dina</label><br>
+<label><input type="radio" name="q17" value="B"> Mom</label><br>
+<label><input type="radio" name="q17" value="C"> Father</label><br>
+<label><input type="radio" name="q17" value="D"> Teacher</label>
+</div>
+
+<div class="question">
+<p>18. What should Dina do?</p>
+<label><input type="radio" name="q18" value="A"> Clean room</label><br>
+<label><input type="radio" name="q18" value="B"> Buy flowers</label><br>
+<label><input type="radio" name="q18" value="C"> Water flowers</label><br>
+<label><input type="radio" name="q18" value="D"> Go home</label>
+</div>
+
+<div class="question">
+<p>19. Arrange: yesterday - football - played - I</p>
+<label><input type="radio" name="q19" value="A"> Yesterday football I played</label><br>
+<label><input type="radio" name="q19" value="B"> I played football yesterday</label><br>
+<label><input type="radio" name="q19" value="C"> Football yesterday played I</label><br>
+<label><input type="radio" name="q19" value="D"> I football played yesterday</label>
+</div>
+
+<div class="question">
+<p>20. Arrange: is - reading - she - book - a</p>
+<label><input type="radio" name="q20" value="A"> She is reading a book</label><br>
+<label><input type="radio" name="q20" value="B"> She reading is a book</label><br>
+<label><input type="radio" name="q20" value="C"> Reading she is a book</label><br>
+<label><input type="radio" name="q20" value="D"> A book she is reading</label>
+</div>
+
+<!-- SOAL 21 -->
+<div class="question">
+<p>21. My father _____ a new car last month.</p>
+<label><input type="radio" name="q21" value="A"> buy</label><br>
+<label><input type="radio" name="q21" value="B"> bought</label><br>
+<label><input type="radio" name="q21" value="C"> buying</label><br>
+<label><input type="radio" name="q21" value="D"> buys</label>
+</div>
+
+<!-- SOAL 22 -->
+<div class="question">
+<p>22. The students _____ their homework now.</p>
+<label><input type="radio" name="q22" value="A"> do</label><br>
+<label><input type="radio" name="q22" value="B"> did</label><br>
+<label><input type="radio" name="q22" value="C"> are doing</label><br>
+<label><input type="radio" name="q22" value="D"> does</label>
+</div>
+
+<!-- SOAL 23 -->
+<div class="question">
+<p>23. While I _____, my brother was watching TV.</p>
+<label><input type="radio" name="q23" value="A"> study</label><br>
+<label><input type="radio" name="q23" value="B"> studied</label><br>
+<label><input type="radio" name="q23" value="C"> was studying</label><br>
+<label><input type="radio" name="q23" value="D"> am studying</label>
+</div>
+
+<!-- SOAL 24 -->
+<div class="question">
+<p>24. A rabbit is _____ than a turtle.</p>
+<label><input type="radio" name="q24" value="A"> fast</label><br>
+<label><input type="radio" name="q24" value="B"> faster</label><br>
+<label><input type="radio" name="q24" value="C"> fastest</label><br>
+<label><input type="radio" name="q24" value="D"> more fastest</label>
+</div>
+
+<!-- SOAL 25 -->
+<div class="question">
+<p>25. The Nile is one of the _____ rivers in the world.</p>
+<label><input type="radio" name="q25" value="A"> long</label><br>
+<label><input type="radio" name="q25" value="B"> longer</label><br>
+<label><input type="radio" name="q25" value="C"> longest</label><br>
+<label><input type="radio" name="q25" value="D"> most long</label>
+</div>
+
+<!-- SOAL 26 -->
+<div class="question">
+<p>26. We _____ basketball yesterday afternoon.</p>
+<label><input type="radio" name="q26" value="A"> play</label><br>
+<label><input type="radio" name="q26" value="B"> played</label><br>
+<label><input type="radio" name="q26" value="C"> playing</label><br>
+<label><input type="radio" name="q26" value="D"> plays</label>
+</div>
+
+<!-- SOAL 27 -->
+<div class="question">
+<p>27. They _____ dinner when the lights went out.</p>
+<label><input type="radio" name="q27" value="A"> have</label><br>
+<label><input type="radio" name="q27" value="B"> had</label><br>
+<label><input type="radio" name="q27" value="C"> were having</label><br>
+<label><input type="radio" name="q27" value="D"> are having</label>
+</div>
+
+<!-- SOAL 28 -->
+<div class="question">
+<p>28. My sister _____ a letter now.</p>
+<label><input type="radio" name="q28" value="A"> writes</label><br>
+<label><input type="radio" name="q28" value="B"> wrote</label><br>
+<label><input type="radio" name="q28" value="C"> is writing</label><br>
+<label><input type="radio" name="q28" value="D"> write</label>
+</div>
+
+<!-- SOAL 29 -->
+<div class="question">
+<p>29. Which sentence is correct?</p>
+<label><input type="radio" name="q29" value="A"> She go to school yesterday.</label><br>
+<label><input type="radio" name="q29" value="B"> She went to school yesterday.</label><br>
+<label><input type="radio" name="q29" value="C"> She going to school yesterday.</label><br>
+<label><input type="radio" name="q29" value="D"> She goes yesterday.</label>
+</div>
+
+<!-- SOAL 30 -->
+<div class="question">
+<p>30. Which sentence uses Present Continuous Tense?</p>
+<label><input type="radio" name="q30" value="A"> I ate rice.</label><br>
+<label><input type="radio" name="q30" value="B"> I eat rice.</label><br>
+<label><input type="radio" name="q30" value="C"> I am eating rice.</label><br>
+<label><input type="radio" name="q30" value="D"> I have eaten rice.</label>
+</div>
+
+<!-- SOAL 31 -->
+<div class="question">
+<p>31. The elephant is _____ animal in the zoo.</p>
+<label><input type="radio" name="q31" value="A"> big</label><br>
+<label><input type="radio" name="q31" value="B"> bigger</label><br>
+<label><input type="radio" name="q31" value="C"> biggest</label><br>
+<label><input type="radio" name="q31" value="D"> more big</label>
+</div>
+
+<!-- SOAL 32 -->
+<div class="question">
+<p>32. While the teacher was explaining, the students _____ carefully.</p>
+<label><input type="radio" name="q32" value="A"> listened</label><br>
+<label><input type="radio" name="q32" value="B"> were listening</label><br>
+<label><input type="radio" name="q32" value="C"> listen</label><br>
+<label><input type="radio" name="q32" value="D"> are listening</label>
+</div>
+
+<!-- SOAL 33 -->
+<div class="question">
+<p>33. Yesterday, we _____ to the beach.</p>
+<label><input type="radio" name="q33" value="A"> go</label><br>
+<label><input type="radio" name="q33" value="B"> gone</label><br>
+<label><input type="radio" name="q33" value="C"> went</label><br>
+<label><input type="radio" name="q33" value="D"> going</label>
+</div>
+
+<!-- SOAL 34 -->
+<div class="question">
+<p>34. "Please submit your assignment tomorrow." The sentence is ...</p>
+<label><input type="radio" name="q34" value="A"> Announcement</label><br>
+<label><input type="radio" name="q34" value="B"> Command</label><br>
+<label><input type="radio" name="q34" value="C"> Recount</label><br>
+<label><input type="radio" name="q34" value="D"> Narrative</label>
+</div>
+
+<!-- SOAL 35 -->
+<div class="question">
+<p>35. A recount text tells about ...</p>
+<label><input type="radio" name="q35" value="A"> Future events</label><br>
+<label><input type="radio" name="q35" value="B"> Imaginary story</label><br>
+<label><input type="radio" name="q35" value="C"> Past experiences</label><br>
+<label><input type="radio" name="q35" value="D"> Instructions</label>
+</div>
+
+<!-- SOAL 36 -->
+<div class="question">
+<p>36. "Meet me at the library at 3 p.m." is an example of ...</p>
+<label><input type="radio" name="q36" value="A"> Short Message</label><br>
+<label><input type="radio" name="q36" value="B"> Recount</label><br>
+<label><input type="radio" name="q36" value="C"> Narrative</label><br>
+<label><input type="radio" name="q36" value="D"> Report</label>
+</div>
+
+<!-- SOAL 37 -->
+<div class="question">
+<p>37. Arrange the words: playing - are - football - they</p>
+<label><input type="radio" name="q37" value="A"> They football are playing</label><br>
+<label><input type="radio" name="q37" value="B"> They are playing football</label><br>
+<label><input type="radio" name="q37" value="C"> Playing they are football</label><br>
+<label><input type="radio" name="q37" value="D"> Football are they playing</label>
+</div>
+
+<!-- SOAL 38 -->
+<div class="question">
+<p>38. Arrange the words: last week - visited - we - grandmother - our</p>
+<label><input type="radio" name="q38" value="A"> We visited our grandmother last week</label><br>
+<label><input type="radio" name="q38" value="B"> Last week grandmother our visited we</label><br>
+<label><input type="radio" name="q38" value="C"> Our grandmother visited we last week</label><br>
+<label><input type="radio" name="q38" value="D"> We our grandmother last week visited</label>
+</div>
+
+<!-- SOAL 39 -->
+<div class="question">
+<p>39. The cheetah is _____ animal on land.</p>
+<label><input type="radio" name="q39" value="A"> fast</label><br>
+<label><input type="radio" name="q39" value="B"> faster</label><br>
+<label><input type="radio" name="q39" value="C"> fastest</label><br>
+<label><input type="radio" name="q39" value="D"> more fast</label>
+</div>
+
+<!-- SOAL 40 -->
+<div class="question">
+<p>40. When I arrived home, my mother _____ dinner.</p>
+<label><input type="radio" name="q40" value="A"> cooks</label><br>
+<label><input type="radio" name="q40" value="B"> cooked</label><br>
+<label><input type="radio" name="q40" value="C"> was cooking</label><br>
+<label><input type="radio" name="q40" value="D"> is cooking</label>
+</div>
+
+</div>
+
+<!-- ISIAN -->
+
+<div class="soal">
+  
+  
+<!-- URAIAN -->
+
+<div class="soal">
+  
+<div class="soal">
+<p><b>1.</b> Buatlah 3 kalimat menggunakan <b>Simple Past Tense</b> tentang kegiatan yang kamu lakukan minggu lalu!</p>
+
+<textarea id="uraian1" rows="5"></textarea>
+</div>
+
+<div class="soal">
+<p><b>2.</b> Susunlah sebuah <b>Recount Text</b> minimal 5 kalimat tentang pengalaman liburan atau pengalaman yang paling berkesan yang pernah kamu alami!</p>
+
+<textarea id="uraian2" rows="8"></textarea>
+</div>
+
+<div class="soal">
+<p><b>3.</b> Buatlah masing-masing 1 kalimat menggunakan:
+<br>1. Positive Degree
+<br>2. Comparative Degree
+<br>3. Superlative Degree
+</p>
+
+<textarea id="uraian3" rows="6"></textarea>
+</div>  
+</div>
+
+<button onclick="periksa()">SELESAI UJIAN</button>
+
+<div id="hasil"></div>
+
+
+</div>
+
+<script>
+
+const kunciPG = {
+q1:"B",
+q2:"C",
+q3:"D",
+q4:"B",
+q5:"C",
+q6:"C",
+q7:"B",
+q8:"C",
+q9:"B",
+q10:"C",
+q11:"C",
+q12:"C",
+q13:"B",
+q14:"C",
+q15:"B",
+q16:"B",
+q17:"A",
+q18:"C",
+q19:"B",
+q20:"A",
+q21:"B",
+q22:"C",
+q23:"C",
+q24:"B",
+q25:"C",
+q26:"B",
+q27:"C",
+q28:"C",
+q29:"B",
+q30:"C",
+q31:"C",
+q32:"B",
+q33:"C",
+q34:"B",
+q35:"C",
+q36:"A",
+q37:"B",
+q38:"A",
+q39:"C",
+q40:"C"};
+
+const pembahasanPG = {
+q1:"Simple Past Tense menggunakan Verb 2. Kata kerja play menjadi played.",
+q2:"Verb 2 dari go adalah went.",
+q3:"Present Continuous Tense menggunakan am/is/are + Verb-ing. Jawaban yang benar adalah is watching.",
+q4:"When digunakan untuk kejadian yang menyela kegiatan yang sedang berlangsung.",
+q5:"Comparative Degree menggunakan adjective + er + than. Tall menjadi taller.",
+q6:"Superlative Degree menggunakan the + adjective-est. High menjadi highest.",
+q7:"Kata sifat panjang menggunakan more + adjective + than. Jadi more difficult than.",
+q8:"When digunakan untuk kejadian yang terjadi saat kegiatan lain sedang berlangsung.",
+q9:"Pengumuman tersebut tentang kegiatan membersihkan sekolah (cleaning activity).",
+q10:"Kegiatan akan dilaksanakan pada hari Saturday.",
+q11:"Pengumuman dibuat oleh Principal (Kepala Sekolah).",
+q12:"Pada teks disebutkan bahwa penulis pergi ke zoo (kebun binatang).",
+q13:"Penulis pergi bersama keluarganya (family).",
+q14:"Pada akhir teks disebutkan 'We were very happy'.",
+q15:"Recount Text menceritakan pengalaman yang terjadi di masa lalu.",
+q16:"Pesan ditulis oleh Mom.",
+q17:"Pesan ditujukan kepada Dina.",
+q18:"Dina diminta menyiram bunga (water the flowers).",
+q19:"Susunan kalimat yang benar adalah I played football yesterday.",
+q20:"Susunan kalimat Present Continuous yang benar adalah She is reading a book.",
+q21:"Kata keterangan last month menunjukkan Simple Past Tense. Verb 2 dari buy adalah bought.",
+q22:"Kata now menunjukkan Present Continuous Tense. Jawaban yang benar adalah are doing.",
+q23:"While biasanya diikuti Past Continuous Tense. Jawabannya was studying.",
+q24:"Perbandingan dua hewan menggunakan Comparative Degree. Fast menjadi faster.",
+q25:"One of the + superlative degree. Long menjadi longest.",
+q26:"Yesterday afternoon menunjukkan Simple Past Tense sehingga menggunakan played.",
+q27:"Kegiatan sedang berlangsung di masa lalu menggunakan Past Continuous Tense, yaitu were having.",
+q28:"Kata now menunjukkan Present Continuous Tense. Jawabannya is writing.",
+q29:"Kalimat Simple Past yang benar menggunakan Verb 2, yaitu went.",
+q30:"Present Continuous Tense menggunakan am/is/are + Verb-ing. Jawaban yang benar adalah I am eating rice.",
+q31:"Superlative Degree dari big adalah biggest.",
+q32:"Dua kegiatan yang berlangsung bersamaan di masa lalu menggunakan Past Continuous Tense, yaitu were listening.",
+q33:"Kata yesterday menunjukkan Simple Past Tense. Verb 2 dari go adalah went.",
+q34:"Kalimat tersebut merupakan perintah atau command.",
+q35:"Recount Text berisi pengalaman atau kejadian yang terjadi di masa lalu.",
+q36:"Pesan singkat seperti itu termasuk Short Message.",
+q37:"Susunan kalimat yang benar adalah They are playing football.",
+q38:"Susunan kalimat yang benar adalah We visited our grandmother last week.",
+q39:"Superlative Degree dari fast adalah fastest.",
+q40:"Kegiatan memasak sedang berlangsung ketika penulis tiba di rumah, sehingga menggunakan was cooking.",
+};  
+  
+const kunciIsian = {
+};
+
+function normal(teks){
+return teks
+.toLowerCase()
+.trim()
+.replace(/-/g," ")
+.replace(/\s+/g," ");
+}
+
+function periksa(){
+
+let benarPG = 0;
+let salahList = "";
+
+for(let kode in kunciPG){
+
+let dipilih =
+document.querySelector(
+'input[name="'+kode+'"]:checked'
+);
+
+if(dipilih){
+
+if(dipilih.value===kunciPG[kode]){
+
+benarPG++;
+
+}else{
+
+salahList +=
+"<p class='salah'>"+
+kode+
+" salah.<br>"+
+"Jawaban benar: "+
+pembahasanPG[kode]+
+"</p>";
+
+}
+
+}else{
+
+salahList +=
+"<p class='salah'>"+
+kode+
+" belum dijawab.<br>"+
+"Jawaban benar: "+
+pembahasanPG[kode]+
+"</p>";
+
+}
+
+} // PENUTUP for kunciPG
+
+let benarIsian = 0;
+
+for(let kode in kunciIsian){
+
+let isi =
+normal(
+document.getElementById(kode).value
+);
+
+let kunci =
+normal(kunciIsian[kode]);
+
+if(isi===""){
+
+salahList +=
+"<p class='salah'>"+
+kode+
+" belum dijawab.<br>Jawaban benar: "+
+kunciIsian[kode]+
+"</p>";
+
+}
+else if(isi===kunci){
+
+benarIsian++;
+
+}
+else{
+
+salahList +=
+"<p class='salah'>"+
+kode+
+" salah.<br>Jawaban benar: "+
+kunciIsian[kode]+
+"</p>";
+
+  }
+
+}
+
+const totalPG = Object.keys(kunciPG).length;
+const totalIsian = Object.keys(kunciIsian).length;
+
+let nilaiPG =
+(benarPG / totalPG) * 50;
+
+let nilaiIsian =
+(benarIsian / totalIsian) * 50;
+
+let nilaiAkhir =
+Math.round(nilaiPG + nilaiIsian);
+
+document.getElementById("hasil").style.display="block";
+
+document.getElementById("hasil").innerHTML=
+"<h2>Hasil Ujian</h2>"+
+"<p>Nama : "+document.getElementById("nama").value+"</p>"+
+"<p>Kelas : "+document.getElementById("kelas").value+"</p>"+
+"<p>Nilai PG : "+nilaiPG+"</p>"+
+"<p>Nilai Isian : "+nilaiIsian+"</p>"+
+"<p><b>Benar PG :</b> "+benarPG+" / "+totalPG+"</p>"+
+"<p><b>Benar Isian :</b> "+benarIsian+" / "+totalIsian+"</p>"+
+"<p><b>Nilai Akhir :</b> "+nilaiAkhir+"</p>"+
+nilaiAkhir+
+"</p>"+
+"<hr>"+
+"<h3>Jawaban Salah</h3>"+
+salahList+
+"<hr>"+
+
+"<h3>Uraian (Periksa Manual)</h3>"+
+
+"<p><b>51.</b> "+document.getElementById("uraian1").value+"</p>"+
+
+"<p><b>52.</b> "+document.getElementById("uraian2").value+"</p>"+
+
+"<p><b>53.</b> "+document.getElementById("uraian3").value+"</p>"+
+
+
+"<br><br>"+
+
+"<button onclick='salinHasil()'>📋 SALIN HASIL</button>";
+}
+function salinHasil(){
+
+let teks =
+document.getElementById("hasil").innerText;
+
+navigator.clipboard.writeText(teks);
+
+alert("Hasil berhasil disalin");
+
+}
+</script>
+
+</body>
+</html>
